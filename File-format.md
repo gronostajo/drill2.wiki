@@ -70,6 +70,8 @@ Drill 2 detects PDS files' format as `legacy`. There are some known differences 
 
     If question starts with a number preceded by hash symbol (`#`) and wrapped in square brackets, then Drill 2 will strip the number and use it as a question identifier. Such identifiers can be used later to add explainations to questions. PDS won't recognize identifiers and will just display them as a part of question. If you're afraid that easily recognizable identifiers will impact learning efficiency, you can use large, hard to remember numbers.
 
+    Example of identifiers can be seen on [[Example question bank]] page.
+
 ## Recommendations
 
 Correct answers can be marked with any number of *greater than* signs, but for readability, number of signs used should be kept consistent across files. It's recommended to use one or three *greater than* signs.
@@ -90,8 +92,8 @@ These letters are used as answer identifiers when adding explainations to questi
 
 Identical identifier rules apply to question identifiers (described above).
 
-## &lt;options&gt; block
+## `<options>` block
 
 `<options>` blocks are Drill 2's extension to PDS file format. PDS will silently ignore such blocks due to a bug described in previous sections of this page.
 
-Features introduced in Drill 2 can be enabled using `<options>` block. Some features inherited from PDS are preconfigurable too.
+Features introduced in Drill 2 can be enabled using `<options>` block. Some features inherited from PDS are preconfigurable too. Using `<options>` blocks is described on the [[&lt;options&gt; block|<options> block]] page.
