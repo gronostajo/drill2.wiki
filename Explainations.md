@@ -27,7 +27,7 @@ Both kinds of identifiers can be reused.
 
 ### Step 2. Adding `<options>` block
 
-If the question bank doesn't have an [[&lt;options&gt; block|<options> block]] yet, you'll have to add it. The block is always located at the end of the file and can be easily recognizable by the `<options>` tag that starts it.
+If the question bank doesn't have an [[&lt;options&gt; block|options- block]] yet, you'll have to add it. The block is always located at the end of the file and can be easily recognizable by the `<options>` tag that starts it.
 
 Add following text at the end of the question bank. Make sure it's preceded by an empty line.
 
