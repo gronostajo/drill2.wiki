@@ -96,4 +96,4 @@ Identical identifier rules apply to question identifiers (described above).
 
 `<options>` blocks are Drill 2's extension to PDS file format. PDS will silently ignore such blocks due to a bug described in previous sections of this page.
 
-Features introduced in Drill 2 can be enabled using `<options>` block. Some features inherited from PDS are preconfigurable too. Using `<options>` blocks is described on the [[&lt;options&gt; block|<options> block]] page.
+Features introduced in Drill 2 can be enabled using `<options>` block. Some features inherited from PDS are preconfigurable too. Using `<options>` blocks is described on the [[&lt;options&gt; block|options- block]] page.
