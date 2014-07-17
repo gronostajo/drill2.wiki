@@ -15,8 +15,9 @@ The block of JSON must be preceded with `<options>` string. That string is strip
 Example of an `<options>` block is presented below.
 
     <options> {
-        "format": "2",
+        "format": "2.1",
         "markdown": true,
+        "mathjax": true,
         "grading": "custom: incorrect ? 0 : (missed == 0) ? 3 : (missed == 1 && correct) ? 1 : 0",
         "radical": true,
         "ptsPerQuestion": 1,
@@ -41,6 +42,7 @@ Example of an `<options>` block is presented below.
 - `format` - file format version
 - `grading` - recommended grading method
 - `markdown` - whether file is Markdown-formatted or not
+- `mathjax` - whether LaTeX and MathML should be parsed in this file
 - `ptsPerQuestion` - how many points each question is worth (applies only if per question grading is recommended)
 - `radical` - whether wrong answers zero score or not (applies only if built-in grading is recommended)
 - `repeatIncorrect` - whether questions with score lower than 100% should be asked again
@@ -60,12 +62,16 @@ Format of `explainations` is described on the [[Explainations]] page.
 
 ### `format`
 
-This field designates the Drill version the file is dedicated for. Present versions of Drill 2 don't use this value, but it can be used in the future for example to switch default values if some behavior will be changed. A warning will be displayed if a file with unrecognized format version is be loaded.
+This field designates the Drill version the file is dedicated for. A warning will be displayed if a file with unrecognized format version is be loaded. In the future this value may also be used to switch default values if some behavior will be changed.
 
 Accepted values:
 
 - `"legacy"` *(default value)* - For files created with PDS in mind.
-- `"2"` - For files dedicated for Drill 2.
+- *2.x* - For files dedicated for Drill 2.
+    - `"2"` - For original Drill 2.
+    - `"2.1"` - For Drill 2 versions that support MathJax.
+
+It is recommended to declare oldest format that supports all features the question bank uses. Declaring newer versions is not recommended. Declaring format that doesn't support features used in the bank is strongly discouraged, because it may prevent incompatibility warning from showing after the bank is loaded.
 
 ### `grading`, `ptsPerQuestion`, `radical`
 
@@ -92,12 +98,23 @@ Accepted values for `ptsPerQuestion`:
 
 Markdown parsing can be enabled for question bodies. Answers and explainations are never parsed as Markdown.
 
-Users can opt out from using Markdown if it's enabled in the `<options>` block, but then can't opt in if it's disabled or undefined. Enabling Markdown on questions that aren't adapted to use it can lead to unexpected behavior.
+Users can opt out from using Markdown if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined. Enabling Markdown on questions that aren't adapted to use it can lead to unexpected behavior.
 
 Accepted values:
 
 - `false` *(default value)* - Disable Markdown and don't let user enable it.
 - `true` - Enable Markdown and let user disable it.
+
+### `mathjax`
+
+This property can be used to enable parsing of TeX, LaTeX, MathML and AsciiMath in question bodies, answers and explainations.
+
+As with Markdown, users can opt out from using formula parsing if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined.
+
+Accepted values:
+
+- `false` *(default value)* - Disable formula parsing and don't let user enable it.
+- `true` - Enable formula parsing and let user disable it.
 
 ### `repeatIncorrect`
 
