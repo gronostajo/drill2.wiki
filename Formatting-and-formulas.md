@@ -24,8 +24,22 @@ More Markdown features are described in [this cheat sheet](http://warpedvisions.
 
 ## Formulas
 
-Formula parsing is provided by MathJax with its default configuration, which enables parsing of TeX, LaTeX, MathML and AsciiMath. For MathJax to be enabled `mathjax` property must be set to `true` in the `<options>` block.
+Formula parsing is provided by MathJax with its default configuration, which enables parsing of TeX, LaTeX and MathML. For MathJax to be enabled `mathjax` property must be set to `true` in the `<options>` block.
 
-Inline formulas should be wrapped with `\(` and `\)` digraphs. Block-style formulas can be designated with either `\[` and `\]` digraphs or `$$` around the formula. For example following text would be parsed as a block-style LaTeX formula:
+(La)TeX formulas should be wrapped with double carets or double dollar signs to be rendered. Formulas with double carets are rendered inline, while double dollar signs causes them to be displayed in a separate line and centered.
 
-    $$x = {-b \pm \sqrt{b^2-4ac} \over 2a}$$
+Example:
+
+    This formula will appear next to this sentence: ^^a^2 + b^2 = c^2^^.
+    This one, on the other hand, will be displayed in a new line: $$e^{\pi i}+1=0$$
+
+![This example rendered](http://i.imgur.com/5iUNYNV.png)
+
+Support for alternative notation which uses `\\(...\\)` and `\\[...\\]` is available. This notation traditionally features single backslash, but another one is required due to [Markdown bracket escaping](http://daringfireball.net/projects/markdown/syntax#backslash). Actual double-backslash support is added in case user opts out of Markdown parsing.
+
+Using the `\\(`bracket notation`\\)` is discouraged because it's not recognizable and requires workarounds when Markdown is disabled at user's will. Support for this notation may be dropped in future versions.
+
+If you still want to use bracket notation, always use double backslashes, even if you don't plan using Markdown.
+
+    Inline formula: \\(a^2 + b^2 = c^2\\).
+    Centered formula: \\[e^{\pi i}+1=0\\]
