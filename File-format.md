@@ -40,18 +40,6 @@ Drill 2 detects PDS files' format as `legacy`. There are some known differences 
 
     Drill 2 will reject the first line (because it looks like a question without answers), while PDS will recognize it as a multiline question. The old behavior is now obsolete, because Drill 2 will split question body into paragraphs and applies margins to them, so adding extra space between paragraphs is unnecessary.
 
-- **Multiline answers**
-
-    Drill 2 doesn't support multiline answers. This feature was dropped because it introduced additional complexity in parser algorithm and impaired readability of question banks. Using multiline answers should be avoided.
-
-    Example below will produce different results in PDS:
-
-        Question?
-        A) Answer 1
-        Answer 1 continued
-        >>>B) Answer 2
-        C) Answer 3
-
 - **Questions without answers**
 
     Both PDS and Drill 2 ignore questions without answers, but PDS's implementation of this feature is buggy and affected by its method of question splitting. The issue can be demonstrated with following text file:
