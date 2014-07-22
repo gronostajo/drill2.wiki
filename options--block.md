@@ -96,7 +96,7 @@ Accepted values for `ptsPerQuestion`:
 
 ### `markdown`
 
-Markdown parsing can be enabled for question bodies. Answers and explainations are never parsed as Markdown. Details on using Markdown are provided on [[Formatting and formulas]] page.
+Markdown parsing can be enabled for question bodies and explainations. Answers are never parsed as Markdown. Details on using Markdown are provided on [[Formatting and formulas]] page.
 
 Users can opt out from using Markdown if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined. Enabling Markdown on questions that aren't adapted to use it can lead to unexpected behavior.
 
@@ -107,7 +107,7 @@ Accepted values:
 
 ### `mathjax`
 
-This property can be used to enable parsing of TeX, LaTeX, MathML and AsciiMath in question bodies, answers and explainations. Details on using formulas are provided on [[Formatting and formulas]] page.
+This property can be used to enable parsing of TeX, LaTeX and MathML in question bodies, answers and explainations. Details on using formulas are provided on [[Formatting and formulas]] page.
 
 As with Markdown, users can opt out from using formula parsing if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined.
 
