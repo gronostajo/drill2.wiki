@@ -6,7 +6,8 @@ Presented below is an example of question bank that can be used to test most fea
     >>>C) Correct
 
     [#1] **2** correct answers below:
-    A) A
+    A) A multiline
+       answer!
     >>>B) Borrect
     >>>C) Correct
 
