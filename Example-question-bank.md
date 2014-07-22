@@ -30,12 +30,6 @@ Presented below is an example of question bank that can be used to test most fea
         "repeatIncorrect": true,
         "explain": "always",
         "explainations": {
-            "1": {
-                "general": "This question's purpose is testing if explainations work.",
-                "answers": {
-                    "A": "Explaination for answer A.",
-                    "B": "Explaination for answer B."
-                }
-            }
+            "1": "This question's purpose is testing if *explainations* work."
         }
     }
