@@ -76,10 +76,6 @@ Letters designating answers don't have to be unique. Following file is valid bot
         Y) Answer 2
         >>>X) Answer 3
 
-These letters are used as answer identifiers when adding explainations to questions (Drill 2 only). Such identifiers can be reused to assign identical explainations to multiple answers.
-
-Identical identifier rules apply to question identifiers (described above).
-
 ## `<options>` block
 
 `<options>` blocks are Drill 2's extension to PDS file format. PDS will silently ignore such blocks due to a bug described in previous sections of this page.
