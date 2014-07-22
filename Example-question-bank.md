@@ -15,9 +15,9 @@ Presented below is an example of question bank that can be used to test most fea
     >>>B) Borrect
     >>>C) Correct
 
-    MathJax test. \(\Delta =\):
-    >>>A) \(b^2-4ac\)
-    B) \(\sqrt{b^2-4ac}\)
+    MathJax test. ^^\Delta =^^:
+    >>>A) ^^b^2-4ac^^
+    B) ^^\sqrt{b^2-4ac}^^
 
     <options> {
         "format": "2",
