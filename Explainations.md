@@ -43,7 +43,7 @@ Add a comma after last property in the `<options>` block and add a new property 
 
 ### Step 4. Adding a new identifier to the `<options>` block
 
-Add a new line between curly brackets and type in question's identifier in double quotes. Then add a colon and an explaination in double quotes.
+Add a new line between curly brackets and type in question's identifier in double quotes. Then add a colon and an explaination in double quotes. `\n` digraphs will be converted to line breaks.
 
     <options> {
         "format": "2",
