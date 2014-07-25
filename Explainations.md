@@ -8,12 +8,14 @@ Adding explainations includes alterations to `<options>` block which has strict 
 
 Questions have to have identifiers if you want to assign them explainations.
 
-Identifiers are added by preceding question body with a hash-prefixed number sorrounded with square brackets. This example question has an identifier `1` assigned:
+Identifiers are added by preceding question body with a hash-prefixed string sorrounded with square brackets. This example question has an identifier `1` assigned:
 
     [#1] Two correct answers here:
     A) Incorrect answer
     >>>B) Correct answer 1
     >>>C) Correct answer 2
+
+Identifiers can only consist of letters, digits, `-`, `+` and `_`.
 
 After assigning question an identifier, you can add explaination to it. Such identifiers can be reused.
 
