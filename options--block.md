@@ -24,12 +24,12 @@ Example of an `<options>` block is presented below.
         "timeLimit": 90,
         "repeatIncorrect": true,
         "explain": "always",
-        "explainations": {
+        "explanations": {
             "1": {
-                "general": "This question's purpose is testing if explainations work.",
+                "general": "This question's purpose is testing if explanations work.",
                 "answers": {
-                    "A": "Explaination for answer A.",
-                    "B": "Explaination for answer B."
+                    "A": "Explanation for answer A.",
+                    "B": "Explanation for answer B."
                 }
             }
         }
@@ -37,8 +37,8 @@ Example of an `<options>` block is presented below.
 
 ## Supported properties
 
-- `explain` - when and how should explaination be available
-- `explainations` - explainations for questions
+- `explain` - when and how should explanation be available
+- `explanations` - explanations for questions
 - `format` - file format version
 - `grading` - recommended grading method
 - `markdown` - whether file is Markdown-formatted or not
@@ -48,17 +48,17 @@ Example of an `<options>` block is presented below.
 - `repeatIncorrect` - whether questions with score lower than 100% should be asked again
 - `timeLimit` - time limit for questions
 
-### `explain`, `explainations`
+### `explain`, `explanations`
 
-Used for adding explainations to questions. Can be used to clarify why certain answers are correct or incorrect.
+Used for adding explanations to questions. Can be used to clarify why certain answers are correct or incorrect.
 
 Accepted values for `explain`:
 
-- `summary` - Explainations are hidden and unavailable until the test is completed.
-- `optional` *(default value)* - Additional button is displayed after checking answers if explainations are available. Clicking the button reveals explainations.
-- `always` - Explainations are immediately shown when answers are checked.
+- `summary` - Explanations are hidden and unavailable until the test is completed.
+- `optional` *(default value)* - Additional button is displayed after checking answers if explanations are available. Clicking the button reveals explanations.
+- `always` - Explanations are immediately shown when answers are checked.
 
-Format of `explainations` is described on the [[Explainations]] page.
+Format of `explanations` is described on the [[Explanations]] page.
 
 ### `format`
 
@@ -96,7 +96,7 @@ Accepted values for `ptsPerQuestion`:
 
 ### `markdown`
 
-Markdown parsing can be enabled for question bodies and explainations. Answers are never parsed as Markdown. Details on using Markdown are provided on [[Formatting and formulas]] page.
+Markdown parsing can be enabled for question bodies and explanations. Answers are never parsed as Markdown. Details on using Markdown are provided on [[Formatting and formulas]] page.
 
 Users can opt out from using Markdown if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined. Enabling Markdown on questions that aren't adapted to use it can lead to unexpected behavior.
 
@@ -107,7 +107,7 @@ Accepted values:
 
 ### `mathjax`
 
-This property can be used to enable parsing of TeX, LaTeX and MathML in question bodies, answers and explainations. Details on using formulas are provided on [[Formatting and formulas]] page.
+This property can be used to enable parsing of TeX, LaTeX and MathML in question bodies, answers and explanations. Details on using formulas are provided on [[Formatting and formulas]] page.
 
 As with Markdown, users can opt out from using formula parsing if it's enabled in the `<options>` block, but they can't opt in if it's disabled or undefined.
 
