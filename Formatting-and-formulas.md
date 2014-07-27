@@ -4,7 +4,7 @@ Drill 2 allows for basic text formatting (including inserting links and images) 
 
 Drill 2 uses Markdown for text formatting. Markdown parsing is disabled by default. To enable it, `markdown` property in the `<options>` block must be set to `true`.
 
-Formatting is available in question bodies and explainations. Answers don't support formatting.
+Formatting is available in question bodies and explanations. Answers don't support formatting.
 
 Markdown uses simple, human-readable markers to apply formatting to text. Basic markers are:
 
