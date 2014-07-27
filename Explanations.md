@@ -1,0 +1,77 @@
+Drill 2 supports adding explanations for questions. These explanations won't be available in PDS, but Drill 2 will let user show them. explanations can be reused between questions.
+
+Adding explanations includes alterations to `<options>` block which has strict syntax and is very sensitive to mistakes. You should try loading the file into Drill 2 after completing each step to be sure you don't have any syntax problems. Any problems with `<options>` block are reported in JavaScript console. Proper indentation will help you avoid mistakes.
+
+## Adding explanations to existing question bank
+
+### Step 1. Adding identifiers
+
+Questions have to have identifiers if you want to assign them explanations.
+
+Identifiers are added by preceding question body with a hash-prefixed string sorrounded with square brackets. This example question has an identifier `1` assigned:
+
+    [#1] Two correct answers here:
+    A) Incorrect answer
+    >>>B) Correct answer 1
+    >>>C) Correct answer 2
+
+Identifiers can only consist of letters, digits, `-`, `+` and `_`.
+
+After assigning question an identifier, you can add explanation to it. Such identifiers can be reused.
+
+### Step 2. Adding `<options>` block
+
+If the question bank doesn't have an [[&lt;options&gt; block|options- block]] yet, you'll have to add it. The block is always located at the end of the file and can be easily recognizable by the `<options>` tag that starts it.
+
+Add following text at the end of the question bank. Make sure it's preceded by an empty line.
+
+    <options> {
+        "format": "2"
+    }
+
+There is one property defined in this block. It informs Drill 2 that the file may support features that weren't available in PDS, including explanations. Consult [[&lt;options&gt; block page|options- block#format-1]] to choose appropriate format version for your file.
+
+### Step 3. Adding explanations object
+
+Add a comma after last property in the `<options>` block and add a new property called `explanations`. Add another pair of curly brackets as its contents.
+
+    <options> {
+        "format": "2",
+        "explanations": {
+        }
+    }
+
+### Step 4. Adding a new identifier to the `<options>` block
+
+Add a new line between curly brackets and type in question's identifier in double quotes. Then add a colon and an explanation in double quotes. `\n` digraphs will be converted to line breaks.
+
+    <options> {
+        "format": "2",
+        "explanations": {
+            "1": "This question's purpose is testing if explanations work."
+        }
+    }
+
+### Step 5. Adding explanations for next identifiers
+
+Adding next explanations is straightforward, but you have to remember about adding commas where they are required.
+
+Presented below is a two-question bank with explanations attached to both of them.
+
+    [#1] Two correct answers below:
+    A) Incorrect answer
+    >>>B) Correct answer
+    >>>C) Another correct answer
+
+    [#2] Three correct answers below:
+    >>>A) One of three correct answers
+    >>>B) One more
+    >>>C) And the third one
+
+    <options> {
+        "format": "2",
+        "explanations": {
+            "1": "Test of explanations.",
+            "2": "Another test."
+        }
+    }
