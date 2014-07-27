@@ -30,7 +30,7 @@ Presented below is an example of question bank that can be used to test most fea
         "timeLimit": 90,
         "repeatIncorrect": true,
         "explain": "always",
-        "explainations": {
-            "1": "This question's purpose is testing if *explainations* work."
+        "explanations": {
+            "1": "This question's purpose is testing if *explanations* work."
         }
     }
