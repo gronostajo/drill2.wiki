@@ -25,8 +25,6 @@ Presented below is an example of question bank that can be used to test most fea
         "markdown": true,
         "mathjax": true,
         "grading": "custom: incorrect ? 0 : (missed == 0) ? 3 : (missed == 1 && correct) ? 1 : 0",
-        "radical": true,
-        "ptsPerQuestion": 1,
         "timeLimit": 90,
         "repeatIncorrect": true,
         "explain": "always",
