@@ -7,6 +7,6 @@ In contrast to PDS, Drill 2 is not a native app. It runs entirely in a web brows
 - [[File format]]
     - [[&lt;options&gt; block|options- block]]
     - [[Custom graders]]
-    - [[Explainations]]
+    - [[Explanations]]
     - [[Formatting and formulas]]
 - [[Example question bank]]
