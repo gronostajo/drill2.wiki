@@ -1,4 +1,4 @@
-`grading` property in [[&lt;options&gt; block|<options> block]] can be used to define custom method for grading answers, for example to replicate real scoring systems used on actual exam. Custom graders aren't affected by `ptsPerQuestion` and `radical` properties.
+`grading` property in [[&lt;options&gt; block|options- block]] can be used to define custom method for grading answers, for example to replicate real scoring systems used on actual exam. Custom graders aren't affected by `ptsPerQuestion` and `radical` properties.
 
 ## Syntax
 
