@@ -56,7 +56,7 @@ Drill 2 detects PDS files' format as `legacy`. There are some known differences 
 
 - **Question identifiers**
 
-    If question starts with a number preceded by hash symbol (`#`) and wrapped in square brackets, then Drill 2 will strip the number and use it as a question identifier. Such identifiers can be used later to add explainations to questions. PDS won't recognize identifiers and will just display them as a part of question. If you're afraid that easily recognizable identifiers will impact learning efficiency, you can use large, hard to remember numbers.
+    If question starts with a number preceded by hash symbol (`#`) and wrapped in square brackets, then Drill 2 will strip the number and use it as a question identifier. Such identifiers can be used later to add explanations to questions. PDS won't recognize identifiers and will just display them as a part of question. If you're afraid that easily recognizable identifiers will impact learning efficiency, you can use large, hard to remember numbers.
 
     Example of identifiers can be seen on [[Example question bank]] page.
 
