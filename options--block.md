@@ -25,13 +25,7 @@ Example of an `<options>` block is presented below.
         "repeatIncorrect": true,
         "explain": "always",
         "explanations": {
-            "1": {
-                "general": "This question's purpose is testing if explanations work.",
-                "answers": {
-                    "A": "Explanation for answer A.",
-                    "B": "Explanation for answer B."
-                }
-            }
+            "1": "This question's purpose is testing if explanations work."
         }
     }
 
